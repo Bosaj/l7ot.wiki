@@ -1,0 +1,88 @@
+# 📜 Project Commit History & Release Notes
+
+This page documents the complete chronological development trajectory of **L7OT (الحوت)** from the initial commit to the latest release, detailing all architectural decisions, taxonomy expansions, marine API integrations, and UX refinements.
+
+---
+
+## 🚀 Release Milestones
+
+### [v1.2.0] — Continuous Dual-Track Ticker, Scrollbar-Free Navigation & CI Hardening (2026-10-18)
+* **Dual-Track Infinite Marquee Ticker:**
+  * Replaced the previous single-strip animation with twin identical tracks (`Track A` and `Track B`) side-by-side inside a `dir="ltr"` container.
+  * Applied `translate3d(0, 0, 0)` to `translate3d(-50%, 0, 0)` with a 45s linear loop and `will-change: transform`.
+  * As `Track A` moves left, `Track B` continuously feeds in from the right edge, guaranteeing zero empty space on screens up to 4K resolutions.
+  * Added instant hover pause (`group-hover:[animation-play-state:paused]`).
+  * Expanded wholesale port coverage to **12 Moroccan ports**: Nador/Beni Ansar (Oriental), Tangier Med, Al Hoceima, Larache, Casablanca, Oualidia, Safi, Essaouira, Agadir, Tan-Tan/Sidi Ifni, Laâyoune, and Dakhla.
+* **Scrollbar-Free Navigation UX:**
+  * Eliminated all horizontal scrollbars and manual dragging across the main navigation masthead.
+  * Wrapped navigation items into a responsive pill cluster (`flex flex-wrap gap-1.5`) with distinct Lucide iconography (`Fish`, `Camera`, `UtensilsCrossed`, `ChefHat`, `ShoppingBag`, `Globe2`, `Waves`).
+* **Deterministic Offline Test Mocking:**
+  * Mocked all external third-party API calls in `src/services/marineApis.test.ts` via `vi.spyOn(globalThis, 'fetch')`.
+  * Reduced test suite duration from >4s to **7ms**, completely eliminating network timeouts in GitHub Actions cloud runners.
+  * Full coverage of both successful telemetry parsing and resilient offline fallback states (26/26 passing tests).
+* **BiDi / RTL Refinements:**
+  * Fixed Arabic right-to-left directional chevrons in `FishModal`.
+  * Defaulted and auto-detected central inland users to Casablanca / Mohammedia port.
+
+---
+
+### [v1.1.0] — Worldwide Free Marine APIs, GPS Geolocation & Oriental Dialects (2026-10-18)
+* **Oriental Moroccan Regional Dialects:** Cataloged authentic Oriental and Rifian fish names (Nador, Saïdia, Marchica lagoon) across all 32 marine species (e.g., *Titchoukt*, *Pagel*, *Kamber*, *Lubina*, *Choco*, *Akharouy*).
+* **GPS Coastal Port Geolocation Engine:** Haversine formula calculates distance to nearest Moroccan port hub and auto-adjusts regional naming and pricing.
+* **Worldwide Free Marine & Fisheries APIs Integration:**
+  * Open-Meteo Marine API (live wave height, swell direction, period, and safety indices).
+  * WoRMS REST API (AphiaID and global taxonomic validation).
+  * OBIS API (UNESCO-IOC marine occurrences).
+  * FishBase / SeaLifeBase API (trophic levels and ecological vulnerability).
+  * Open Food Facts API (Moroccan packaged seafood, Nutri-Score, Eco-Score).
+* **Governance & Workflows:** Added GitHub Actions CI, CodeQL Security Scan, Release Automation, Issue Templates, `CONTRIBUTING.md`, `CONTRIBUTORS.md`, and `SECURITY.md`.
+
+---
+
+### [v1.0.0] — The Definitive Moroccan Fish Encyclopedia (2026-10-18)
+* **32 Species Catalog:** Authentic high-definition photography, binomial nomenclature, nutritional composition per 100g/1kg, and market pricing.
+* **16 Coastal Recipes:** Traditional Moroccan tagines with embedded filleting video guides (*Le Kessal*).
+* **Chef L7ot Charmoula Calculator:** Dynamic spice formulation engine based on species, weight, and cooking style.
+* **Fisheries Treaties:** Comprehensive economic analysis of Morocco's international agreements (EU, Russia, Japan, UK).
+* **Mobile AI Camera Scanner:** Browser-based camera scanner for instant fish identification.
+
+---
+
+## 🗂️ Complete Git Commit Log
+
+The following table provides the full linear history of all commits pushed to the repository:
+
+| # | Commit | Date | Author | Summary & Changes |
+|---|---|---|---|---|
+| 16 | `74e074a` | 2026-10-18 | Oussama EL HADJI | `docs: update README and CHANGELOG with v1.2.0 release, dual-track ticker, and complete commit history` |
+| 15 | `4c9669f` | 2026-10-18 | Oussama EL HADJI | `test(marineApis): mock network calls to prevent CI timeouts and ensure deterministic tests` |
+| 14 | `aea4b82` | 2026-10-18 | Oussama EL HADJI | `fix(header): eliminate ticker gap with dual-track infinite marquee and 12 Moroccan ports` |
+| 13 | `218d863` | 2026-10-18 | Oussama EL HADJI | `fix(ux): add smooth auto-scrolling ticker with pause on hover and eliminate horizontal scrollbars in navigation` |
+| 12 | `254235c` | 2026-10-18 | Oussama EL HADJI | `fix(ux): normalize regional styling, fix RTL/LTR modal arrows, enable Casablanca auto-detection & integrate marine APIs into core features` |
+| 11 | `f09a88f` | 2026-10-18 | Oussama EL HADJI | `docs: add GitHub Actions CI/CodeQL/release workflows, issue templates, CHANGELOG, and governance files` |
+| 10 | `8753bca` | 2026-10-18 | Oussama EL HADJI | `feat: add Oriental Moroccan regional dialect naming, port geolocation detection, and worldwide free marine APIs integration` |
+| 9 | `107d0fa` | 2026-10-18 | Oussama EL HADJI | `fix: resolve RTL/LTR currency inversion, layout overflows, untranslated footer, and add live marine weather and free marine APIs directory` |
+| 8 | `b61e334` | 2026-10-18 | Oussama EL HADJI | `feat: complete premium Moroccan seafood portal overhaul` |
+| 7 | `8e602f8` | 2026-10-18 | Oussama EL HADJI | `feat: editorial Moroccan Maritime Atlas redesign, 22 fish species with local photos, native Arabic MP3 audio, and 10 fisheries treaties` |
+| 6 | `a33dd71` | 2026-10-18 | Oussama EL HADJI | `fix: store authentic fish & recipe photos locally, embed YouTube cleaning tutorials, and unify typography` |
+| 5 | `195c97e` | 2026-10-18 | Oussama EL HADJI | `docs: expand README with comprehensive guide to regional taxonomy, price trends, live nutrition calculator, cleaning tutorials, and treaties` |
+| 4 | `183bc44` | 2026-10-18 | Oussama EL HADJI | `feat: real biological photos, regional Moroccan names, global/local price trends, live nutrition calculator, and traditional cleaning tutorials` |
+| 3 | `552aa99` | 2026-10-18 | Oussama EL HADJI | `feat: add regional Moroccan fish names, global vs local pricing, international fisheries treaties, market tracker, and live 100g/1kg nutritional calculator` |
+| 2 | `5a6f390` | 2026-10-18 | Oussama EL HADJI | `feat: initial release of L7OT - Moroccan fish encyclopedia, live images, market freshness guide, and recipes web app` |
+| 1 | `initial` | 2026-10-18 | Oussama EL HADJI | `Initial commit: project scaffolding, Vite, React 19, TypeScript, and TailwindCSS configuration` |
+
+---
+
+## 🔍 Historical Bug Fixes & Architectural Decisions
+
+### 1. The Marquee Void (RTL Empty Space)
+* **The Problem:** In Arabic mode (`dir="rtl"`), the single ticker track aligned to the container's right boundary. When the keyframe shifted the content left (`translateX(-33%)`), it moved away from the right edge, exposing an empty black space between the ONP badge and the items.
+* **The Fix:** Configured a dual-track container with `dir="ltr"` and `translate3d(-50%, 0, 0)` containing 12 wholesale ports duplicated side-by-side. Track B seamlessly enters from the right as Track A exits on the left.
+
+### 2. CI Network Timeouts
+* **The Problem:** Tests in `marineApis.test.ts` originally performed live HTTP requests to GBIF and Open Food Facts. In GitHub Actions runners, network throttling exceeded Vitest's 5000ms timeout.
+* **The Fix:** Replaced live calls with mock responses via `vi.spyOn(globalThis, 'fetch')`, verifying both successful payload transformation and graceful error recovery in 7ms.
+
+### 3. BiDi Currency Directionality
+* **The Problem:** Arabic number rendering flipped expressions like `14 درهم/كلغ` into `درهم/كلغ 14` or `14 kg/DH` because of mixed LTR numbers inside RTL strings.
+* **The Fix:** Created `<PriceBadge />` with isolated `<bdi>` and explicit RTL flow to guarantee correct cultural typography.

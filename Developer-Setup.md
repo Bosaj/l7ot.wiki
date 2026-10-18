@@ -100,10 +100,19 @@ l7ot/
 
 ---
 
-## 🧪 Testing Guidelines
+## 🧪 Testing Guidelines & Deterministic Mocking
 
-When adding a new fish species, recipe, or API service:
-1. Ensure the species satisfies the `Fish` interface in `src/data/types.ts`.
-2. Provide all 4 regional dialects (`chamal`, `oriental`, `centre`, `sud`).
-3. Run `npm run typecheck` to confirm 0 compilation errors.
-4. Run `npm run test` to verify Vitest assertions.
+L7OT uses **Vitest** for component, library, and API testing:
+* **Deterministic Network Mocking:** Third-party APIs (Open-Meteo, WoRMS, OBIS, FishBase, Open Food Facts, GBIF) are strictly mocked using `vi.spyOn(globalThis, 'fetch')` in `src/services/marineApis.test.ts`. This ensures:
+  1. Tests execute in **7ms** without network dependencies.
+  2. Cloud CI runners never fail due to third-party outages or rate limiting.
+  3. Both successful responses and graceful network fallback states are tested thoroughly.
+* **Component Testing:** `src/App.test.tsx` tests navigation tab switching, RTL/LTR layout, regional dialect searches, and localization.
+* **Algorithm Testing:** `src/lib/charmoula.test.ts` and `src/lib/moroccanRegions.test.ts` test gram-level spice formulas and Haversine port geolocation.
+
+To run the full suite:
+```bash
+npm run test        # Runs all 26 unit and integration tests
+npm run typecheck   # Validates TypeScript types (0 errors)
+npm run build       # Validates production Vite compilation
+```

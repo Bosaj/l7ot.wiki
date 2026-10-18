@@ -19,6 +19,7 @@
 * **💻 Engineering & Architecture**
   * [📱 AI Camera Fish Scanner](Fish-Scanner-AI)
   * [🛠️ Developer Setup & CI/CD](Developer-Setup)
+  * [📜 Commit History & Changelog](Commit-History-and-Changelog)
 
 ---
 [⭐ GitHub Repository](https://github.com/Bosaj/l7ot)

@@ -15,6 +15,7 @@ Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides
 | **Economics & Treaties** | ONP port auctions, wholesale market drivers, and 10 international treaties | [View Economics →](Economics-and-Treaties) |
 | **AI Scanner** | Computer vision species identification and sensory freshness classification | [View AI Scanner →](Fish-Scanner-AI) |
 | **Developer Setup** | Setup, TypeScript contracts, Vitest suite, and GitHub Actions CI/CD | [View Dev Setup →](Developer-Setup) |
+| **Commit History & Releases** | Full chronological git log from initial commit to v1.2.0 | [View Commit History →](Commit-History-and-Changelog) |
 
 ---
 
