@@ -54,6 +54,7 @@ The following table provides the full linear history of all commits pushed to th
 
 | # | Commit | Date | Author | Summary & Changes |
 |---|---|---|---|---|
+| 17 | `6e2d3c1` | 2026-10-18 | Oussama EL HADJI | `fix(security): resolve CodeQL CWE-116 incomplete multi-character sanitization in download-images.mjs` |
 | 16 | `74e074a` | 2026-10-18 | Oussama EL HADJI | `docs: update README and CHANGELOG with v1.2.0 release, dual-track ticker, and complete commit history` |
 | 15 | `4c9669f` | 2026-10-18 | Oussama EL HADJI | `test(marineApis): mock network calls to prevent CI timeouts and ensure deterministic tests` |
 | 14 | `aea4b82` | 2026-10-18 | Oussama EL HADJI | `fix(header): eliminate ticker gap with dual-track infinite marquee and 12 Moroccan ports` |
@@ -86,3 +87,7 @@ The following table provides the full linear history of all commits pushed to th
 ### 3. BiDi Currency Directionality
 * **The Problem:** Arabic number rendering flipped expressions like `14 درهم/كلغ` into `درهم/كلغ 14` or `14 kg/DH` because of mixed LTR numbers inside RTL strings.
 * **The Fix:** Created `<PriceBadge />` with isolated `<bdi>` and explicit RTL flow to guarantee correct cultural typography.
+
+### 4. CodeQL Incomplete Multi-Character Sanitization (CWE-116)
+* **The Problem:** CodeQL security scanning flagged `scripts/download-images.mjs` with rule `js/incomplete-multi-character-sanitization` due to single-pass `.replace(/<[^>]+>/g, '')` on untrusted Wikimedia metadata.
+* **The Fix:** Implemented `sanitizeHtml()` with an iterative loop stripping nested tags until fixed-point equality, followed by single-character markup neutralizer `.replace(/[<>]/g, '')`, permanently resolving security alert #1.
