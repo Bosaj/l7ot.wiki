@@ -13,6 +13,7 @@ Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides
 | **Marine APIs Architecture** | Real-time wave telemetry, WoRMS, OBIS, FishBase, and Open Food Facts APIs | [View API Guide →](Marine-APIs-Architecture) |
 | **Culinary & Kessal** | Authentic Moroccan charmoula formulas, coastal tagines, and filleting guide | [View Recipes & Kessal →](Culinary-and-Kessal-Guide) |
 | **Economics & Treaties** | ONP port auctions, wholesale market drivers, and 10 international treaties | [View Economics →](Economics-and-Treaties) |
+| **Maritime Law & Spearfishing** | Moroccan fishing laws (Dahir 1973, Law 15-12), minimum sizes, and biological rest | [View Regulations →](Moroccan-Maritime-Law-and-Fishing-Regulations) |
 | **AI Scanner** | Computer vision species identification and sensory freshness classification | [View AI Scanner →](Fish-Scanner-AI) |
 | **Developer Setup** | Setup, TypeScript contracts, Vitest suite, and GitHub Actions CI/CD | [View Dev Setup →](Developer-Setup) |
 | **Commit History & Releases** | Full chronological git log from initial commit to v1.2.0 | [View Commit History →](Commit-History-and-Changelog) |

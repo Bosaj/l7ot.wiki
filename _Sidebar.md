@@ -12,9 +12,10 @@
   * [🔪 The Kessal Cleaning Guide](Culinary-and-Kessal-Guide#le-kessal--fishmonger-cleaning-culture)
   * [🧭 Port Freshness Audit](Culinary-and-Kessal-Guide#freshness-audit)
 
-* **📊 Economics & Treaties**
+* **📊 Economics, Treaties & Maritime Law**
   * [📜 International Fisheries Treaties](Economics-and-Treaties)
   * [🏛️ ONP Auctions & Market Economics](Economics-and-Treaties#onp-digital-auctions--market-mechanisms)
+  * [⚖️ Maritime Law & Spearfishing Guide](Moroccan-Maritime-Law-and-Fishing-Regulations)
 
 * **💻 Engineering & Architecture**
   * [📱 AI Camera Fish Scanner](Fish-Scanner-AI)
