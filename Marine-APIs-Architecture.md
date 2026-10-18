@@ -84,3 +84,27 @@ console.log("Nador Wave Height:", data.current.wave_height, "meters");
   * Area 37: Mediterranean and Black Sea (البحر الأبيض المتوسط)
   * 3-Alpha Species Codes: `PIL` (*Sardina pilchardus*), `HKE` (*Merluccius merluccius*), `OCC` (*Octopus vulgaris*).
 * **Use Case:** Historical catch benchmarks and Moroccan quota analytics.
+
+---
+
+## 🌍 9. Global Biodiversity Information Facility (GBIF) API
+
+* **Endpoint:** `https://api.gbif.org/v1/occurrence/search?scientificName={ScientificName}&country=MA&limit=4`
+* **Authentication:** **100% Free Open Access, Zero Key Required**
+* **Telemetry:** Research-grade geo-referenced sightings along the Moroccan coast (Tangier, Casablanca, Safi, Agadir, Al Hoceïma), observation dates, IUCN Red List categories, and direct photo links from iNaturalist.
+* **Use Case:** Embedded directly in the Fish Modal Overview tab under "Marine Ecology & Sightings in Moroccan Waters" to give consumers real empirical proof of local coastal abundance.
+
+---
+
+## 🎯 Practical Consumer Integration in L7OT
+
+Rather than keeping APIs isolated in a technical sandbox, L7OT embeds live telemetry directly into core consumer flows:
+
+1. **`LiveMarineConditionsWidget` (Market Guide & Modal):**
+   * Uses Open-Meteo Marine API to fetch wave height, swell, and wave period at the user's detected local port (Casablanca, Safi, Tangier, Nador, etc.).
+   * Automatically evaluates `getSeaStateImpact()`: translates raw ocean physics into actionable market advice for Moroccan buyers (*"Rough seas today = artisanal boats docked = lower sardine supply and higher retail prices"*).
+2. **Marine Sustainability Badges (`FishCard` & `FishModal`):**
+   * Uses FishBase vulnerability index (<40 = Sustainable catch, >60 = Regulated/Protected) directly on catalog cards.
+3. **Pantry & Canned Fish Audit (`FishModal` Nutrition Tab):**
+   * Embeds Open Food Facts data directly below the fresh nutrition calculator, showing Moroccan canned fish brands with Nutri-Score & Eco-Score.
+
