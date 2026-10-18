@@ -1,6 +1,6 @@
-# 🐟 Species Catalog (فهرس الـ 32 نوعاً بحرياً)
+# 🐟 Species Catalog (فهرس الـ 44 نوعاً بحرياً)
 
-The L7OT database catalogs **32 verified marine species** commonly harvested along the Moroccan Atlantic and Mediterranean littoral.
+The L7OT database catalogs **44 verified marine species** commonly harvested along the Moroccan Atlantic and Mediterranean littoral.
 
 ---
 
@@ -40,6 +40,18 @@ The L7OT database catalogs **32 verified marine species** commonly harvested alo
 | **30** | **محار الوليدية (Huître)** | Huître creuse | *Magallana gigas* | Mollusque | Atlantic | 9.0 g | 680 mg | 70 |
 | **31** | **الصدف / لميخاس (Palourde)** | Palourde croisée | *Ruditapes decussatus* | Mollusque | Both | 13.5 g | 420 mg | 90 |
 | **32** | **باوقة (Bogue)** | Bogue | *Boops boops* | Poisson Blanc | Both | 18.0 g | 480 mg | 12 |
+| **33** | **ميرو / أمود (Mérou)** | Mérou brun | *Epinephelus marginatus* | Poisson Blanc | Both | 19.4 g | 520 mg | 140 |
+| **34** | **حمار البحر (Baudroie)** | Baudroie commune / Lotte | *Lophius piscatorius* | Poisson Blanc | Both | 15.8 g | 280 mg | 95 |
+| **35** | **تربو (Turbot)** | Turbot | *Scophthalmus maximus* | Poisson Blanc | Both | 16.9 g | 640 mg | 150 |
+| **36** | **مربور / خنزيرة (Marbré)** | Marbré | *Lithognathus mormyrus* | Poisson Blanc | Both | 19.1 g | 480 mg | 65 |
+| **37** | **شرغو طمبور (Sar tambour)** | Sar tambour | *Diplodus cervinus* | Poisson Blanc | Both | 19.6 g | 510 mg | 70 |
+| **38** | **ليشة (Liche amie)** | Liche amie | *Lichia amia* | Poisson Bleu | Both | 21.2 g | 890 mg | 60 |
+| **39** | **بوكشاش / شبوك (Rascasse)** | Rascasse rouge | *Scorpaena scrofa* | Poisson Blanc | Both | 18.7 g | 440 mg | 110 |
+| **40** | **أومبرين (Ombrine)** | Ombrine côtière | *Umbrina cirrosa* | Poisson Blanc | Both | 18.5 g | 510 mg | 80 |
+| **41** | **همار أزرق (Homard)** | Homard européen | *Homarus gammarus* | Crustacé | Both | 19.0 g | 390 mg | 350 |
+| **42** | **زريقة رمادية (Dorade grise)** | Dorade grise / Griset | *Spondyliosoma cantharus* | Poisson Blanc | Both | 18.8 g | 460 mg | 55 |
+| **43** | **سيرني (Cernier)** | Cernier commun | *Polyprion americanus* | Poisson Blanc | Both | 19.2 g | 490 mg | 120 |
+| **44** | **حريشة (Grande vive)** | Grande vive | *Trachinus draco* | Poisson Blanc | Both | 18.0 g | 360 mg | 40 |
 
 ---
 

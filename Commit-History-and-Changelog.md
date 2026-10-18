@@ -6,6 +6,31 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
+### [v1.4.0] — Expanded Marine Taxonomy (44 Species Total) & Multi-Language Video Guide (2026-10-18)
+* **12 New Commercial Species (44 Total):**
+  * Integrated Mérou brun, Baudroie (Lotte), Turbot, Marbré, Sar tambour, Liche amie, Rascasse rouge, Ombrine côtière, Homard bleu, Dorade grise, Cernier commun, and Grande vive.
+  * Sourced 12 high-resolution, curated Wikimedia Commons photos stored in `public/images/fish/` with licensing attribution in `CREDITS.json`.
+  * Multi-regional dialect terminology cataloged across Chamal, Oriental (Rif), Centre, and Sud/Souss.
+* **Multi-Language Video Filleting & Preparation Selector:**
+  * Added instant language switcher (`🇲🇦 الدارجة`, `🇫🇷 Français`, `🇬🇧 English`) within the modal video player.
+  * Embedded dynamic, species-tailored YouTube search queries preventing generic video loops.
+* **Zero-Scrollbar Modal Navigation UX:**
+  * Replaced horizontal overflow navigation with a responsive wrapping pill cluster (`scrollbar-none`).
+  * Enforced background page scroll locking during modal active states.
+  * Refined Arabic live ticker typography with natural right-to-left currency and trend orientation (`55 درهم/كلغ ▼`).
+
+---
+
+### [v1.3.0] — Moroccan Maritime Law, Spearfishing Compliance & Catch Size Engine (2026-10-18)
+* **Moroccan Maritime Law Module (`MaritimeLawGuide`):**
+  * Ingested legal provisions from Dahir 1973 and Arrêté ministériel n° 1154-88 (minimum commercial catch sizes for pelagics, demersals, cephalopods, crustaceans).
+  * Interactive dual-color visual fish size ruler showing prohibited sub-legal zone vs legal commercial zone.
+  * Official biological resting calendars (*Repos biologique*) for Dusky Grouper (*Mérou*) and Common Octopus (*Poulpe*).
+* **Apnea Spearfishing (Chasse sous-marine) Code:**
+  * 6 golden rules under DPM authority: apnea-only requirement, daytime hunting only, mandatory surface marker buoy with Alpha flag, non-commercial catch limit, and mandatory administrative licensing.
+
+---
+
 ### [v1.2.0] — Continuous Dual-Track Ticker, Scrollbar-Free Navigation & CI Hardening (2026-10-18)
 * **Dual-Track Infinite Marquee Ticker:**
   * Replaced the previous single-strip animation with twin identical tracks (`Track A` and `Track B`) side-by-side inside a `dir="ltr"` container.
@@ -54,6 +79,9 @@ The following table provides the full linear history of all commits pushed to th
 
 | # | Commit | Date | Author | Summary & Changes |
 |---|---|---|---|---|
+| 20 | `92a11cf` | 2026-10-18 | Oussama EL HADJI | `feat(taxonomy, legal, ux): add 12 Moroccan marine species (44 total), Maritime Law Guide & fix modal UX` |
+| 19 | `c4f3dfa` | 2026-10-18 | Oussama EL HADJI | `fix(ui): correct Arabic exports number format (+31 مليار درهم) and add open-source issue/email reporting footer` |
+| 18 | `a80b6a9` | 2026-10-18 | Oussama EL HADJI | `docs(changelog): record CodeQL CWE-116 fix and updated commit log` |
 | 17 | `6e2d3c1` | 2026-10-18 | Oussama EL HADJI | `fix(security): resolve CodeQL CWE-116 incomplete multi-character sanitization in download-images.mjs` |
 | 16 | `74e074a` | 2026-10-18 | Oussama EL HADJI | `docs: update README and CHANGELOG with v1.2.0 release, dual-track ticker, and complete commit history` |
 | 15 | `4c9669f` | 2026-10-18 | Oussama EL HADJI | `test(marineApis): mock network calls to prevent CI timeouts and ensure deterministic tests` |

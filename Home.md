@@ -8,15 +8,15 @@ Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides
 
 | Section | Focus | Quick Link |
 |---|---|---|
-| **Species Catalog** | 32 Moroccan marine species with Latin taxonomy, nutrition, and market values | [View Catalog →](Species-Catalog) |
+| **Species Catalog** | 44 Moroccan marine species with Latin taxonomy, nutrition, and market values | [View Catalog →](Species-Catalog) |
 | **Regional Dialects** | Coastal Darija, Tarifit (Oriental), Chamali, and Souss/Hassani fish names | [View Dialects →](Regional-Dialects-Morocco) |
 | **Marine APIs Architecture** | Real-time wave telemetry, WoRMS, OBIS, FishBase, and Open Food Facts APIs | [View API Guide →](Marine-APIs-Architecture) |
-| **Culinary & Kessal** | Authentic Moroccan charmoula formulas, coastal tagines, and filleting guide | [View Recipes & Kessal →](Culinary-and-Kessal-Guide) |
+| **Culinary & Kessal** | Authentic Moroccan charmoula formulas, coastal tagines, and multi-language video guide | [View Recipes & Kessal →](Culinary-and-Kessal-Guide) |
 | **Economics & Treaties** | ONP port auctions, wholesale market drivers, and 10 international treaties | [View Economics →](Economics-and-Treaties) |
-| **Maritime Law & Spearfishing** | Moroccan fishing laws (Dahir 1973, Law 15-12), minimum sizes, and biological rest | [View Regulations →](Moroccan-Maritime-Law-and-Fishing-Regulations) |
+| **Maritime Law & Spearfishing** | Moroccan fishing laws (Dahir 1973, Arrêté 1154-88), minimum sizes, and biological rest | [View Regulations →](Moroccan-Maritime-Law-and-Fishing-Regulations) |
 | **AI Scanner** | Computer vision species identification and sensory freshness classification | [View AI Scanner →](Fish-Scanner-AI) |
 | **Developer Setup** | Setup, TypeScript contracts, Vitest suite, and GitHub Actions CI/CD | [View Dev Setup →](Developer-Setup) |
-| **Commit History & Releases** | Full chronological git log from initial commit to v1.2.0 | [View Commit History →](Commit-History-and-Changelog) |
+| **Commit History & Releases** | Full chronological git log from initial commit to v1.4.0 | [View Commit History →](Commit-History-and-Changelog) |
 
 ---
 
@@ -36,7 +36,7 @@ L7OT unifies these domains into a single, high-performance, open-source web plat
 
 ## 📊 Core Dataset At a Glance
 
-* **Documented Species:** 32 verified Moroccan marine species.
+* **Documented Species:** 44 verified Moroccan marine species.
 * **Coastal Recipes:** 16 heritage recipes with video guides.
 * **International Treaties:** 10 bilateral and multilateral agreements analyzed.
 * **Supported Dialects:** 4 primary coastal zones (Oriental/Rif, Chamal, Centre, Souss/Sahara).
