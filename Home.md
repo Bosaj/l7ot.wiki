@@ -1,1 +1,42 @@
-Welcome to the l7ot wiki!
+# 🌊 L7OT (الحوت) — Documentation & Knowledge Base
+
+Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides comprehensive documentation on Moroccan marine taxonomy, coastal dialects, oceanographic APIs, international fisheries agreements, and authentic coastal gastronomy.
+
+---
+
+## 🧭 Navigation Matrix
+
+| Section | Focus | Quick Link |
+|---|---|---|
+| **Species Catalog** | 32 Moroccan marine species with Latin taxonomy, nutrition, and market values | [View Catalog →](Species-Catalog) |
+| **Regional Dialects** | Coastal Darija, Tarifit (Oriental), Chamali, and Souss/Hassani fish names | [View Dialects →](Regional-Dialects-Morocco) |
+| **Marine APIs Architecture** | Real-time wave telemetry, WoRMS, OBIS, FishBase, and Open Food Facts APIs | [View API Guide →](Marine-APIs-Architecture) |
+| **Culinary & Kessal** | Authentic Moroccan charmoula formulas, coastal tagines, and filleting guide | [View Recipes & Kessal →](Culinary-and-Kessal-Guide) |
+| **Economics & Treaties** | ONP port auctions, wholesale market drivers, and 10 international treaties | [View Economics →](Economics-and-Treaties) |
+| **AI Scanner** | Computer vision species identification and sensory freshness classification | [View AI Scanner →](Fish-Scanner-AI) |
+| **Developer Setup** | Setup, TypeScript contracts, Vitest suite, and GitHub Actions CI/CD | [View Dev Setup →](Developer-Setup) |
+
+---
+
+## 🏛️ Platform Mission & Geographic Scope
+
+Morocco possesses an exceptional maritime territory extending over **3,500 kilometers of coastline**, bordering both the Mediterranean Sea (512 km) and the Atlantic Ocean (2,934 km). With an Exclusive Economic Zone (EEZ) exceeding **1 million km²**, the Kingdom is the **#1 fish producer in Africa** and the world's leading exporter of canned sardines (*Sardina pilchardus*).
+
+Despite this global leadership, domestic consumers and culinary enthusiasts often struggle with:
+1. **Linguistic Variations:** A single fish (e.g. *Pagellus bogaraveo*) is called **باخيل (Pagel)** in Nador, **باجيل الحجرة** in Tangier, **الباجو الملكي** in Casablanca, and **أزوغار** in Agadir.
+2. **Freshness Assessment:** Knowing how to evaluate ocular clarity, gill coloration, and flesh elasticity at traditional markets.
+3. **Port Auction Transparency:** Understanding the benchmark spot prices from the *Office National des Pêches (ONP)* versus consumer retail markups.
+4. **Marine Safety:** Accessing real-time sea wave heights, swell directions, and safety indices before visiting coastal fish markets.
+
+L7OT unifies these domains into a single, high-performance, open-source web platform.
+
+---
+
+## 📊 Core Dataset At a Glance
+
+* **Documented Species:** 32 verified Moroccan marine species.
+* **Coastal Recipes:** 16 heritage recipes with video guides.
+* **International Treaties:** 10 bilateral and multilateral agreements analyzed.
+* **Supported Dialects:** 4 primary coastal zones (Oriental/Rif, Chamal, Centre, Souss/Sahara).
+* **Connected APIs:** 8 free and open oceanographic, meteorological, and taxonomic APIs.
+* **Supported Languages:** Arabic (العربية - RTL), French (Français), English (English).
