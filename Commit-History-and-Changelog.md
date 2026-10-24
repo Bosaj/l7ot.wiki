@@ -6,6 +6,25 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
+### [v1.9.0] — Mode Pêcheur en Mer, Full Offline PWA Caching & High-Seas Marine Navigator (2026-10-24)
+* **Full Offline PWA Service Worker Caching ("Mode Pêcheur en Mer"):**
+  * Enhanced `vite-plugin-pwa` Workbox engine to precache 112 assets totaling 18.09 MB (`maximumFileSizeToCacheInBytes: 15MB`), including all 44 high-res Moroccan fish specimens in `public/images/fish/`, webfonts, and biological regulatory tables.
+  * Guarantees 100% offline functionality when sailing offshore with zero cellular signal (0G / No 4G/5G).
+* **High-Seas Marine Navigator & Gyro Compass (`MarineGpsNavigator.tsx`):**
+  * Built an offshore nautical bridge dashboard featuring a rotating SVG gyro compass dial with magnetic needle pointing toward refuge ports.
+  * Real-time GPS telemetry: Latitude / Longitude in Nautical DMS (`DD°MM'SS" N/W`) and Decimal Degrees, Speed Over Ground (SOG) in Knots, and GPS precision accuracy ($\pm x$ meters).
+  * Haversine Proximity Engine computing nautical distance (`NM`), azimuth bearing ($0-359^\circ$), and sailing travel duration at 8 knots across all 17 Moroccan ONP ports.
+* **Moroccan Sovereign Maritime Zone Classifier:**
+  * Categorizes vessel distance according to Dahir 1-73-211 and UNCLOS: Territorial Waters (0–12 NM), Contiguous Zone (12–24 NM), Moroccan Exclusive Economic Zone (ZEE 200 NM), and International High Seas (> 200 NM).
+* **Marine Protected Areas (AMPs) Sanctuary Proximity Alarm:**
+  * Real-time safety status monitoring near 5 marine reserves (Al Hoceima National Park, Marchica Lagoon, Sidi Boughaba, Souss-Massa, and Dakhla Bay) with cautionary biological rest warnings per Dahir 1973.
+* **VHF Channel 16 & MRCC Emergency Mayday Generator:**
+  * Pre-formatted international distress broadcast message (Canal 16 VHF - 156.800 MHz) with 1-click clipboard copy and direct contact numbers for MRCC Rabat (+212 537 62 58 77), Gendarmerie Maritime (177), and Protection Civile (150).
+* **Persistent Offshore Status Banner (`OffshoreFishermanBanner.tsx`):**
+  * Live online/offline listener with manual high-seas simulation toggle, sonar ping animation, and quick launcher button.
+
+---
+
 ### [v1.8.0] — Interactive 3,500 km Moroccan Coastal GIS Map & Port Species Hotspots (2026-10-24)
 * **Interactive 3,500 km Moroccan Coastal GIS Map (`MoroccanCoastalRadar.tsx`):**
   * Added as first-class Navigation Tab (`02 · خريطة السواحل والموانئ / Carte GIS`) with full mobile and desktop support.
