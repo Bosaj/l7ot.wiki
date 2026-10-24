@@ -6,6 +6,28 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
+### [v2.1.1] — Universal Mobile Viewport Optimization, Zero Horizontal Overflow & Prominent Language Switcher (2026-10-24)
+* **Mobile Viewport & Overflow Elimination:**
+  * Replaced ambient blur elements with pure CSS hardware-accelerated radial gradients, eliminating the 47px horizontal layout expansion in RTL browsers.
+  * Added overflow-x: clip on html, body, and #root.
+  * Universal protection on all select elements (max-width: 100% !important; text-overflow: ellipsis; overflow: hidden;).
+  * Converted port and footer action buttons to clean, symmetrical mobile grids.
+* **Service Worker Update Configuration:**
+  * Enabled skipWaiting, clientsClaim, and cleanupOutdatedCaches in vite-plugin-pwa.
+* **Production Integration:**
+  * Configured official repository homepage to https://l7ot.vercel.app and registered active Vercel Production deployment in GitHub Deployments.
+
+---
+
+### [v2.1.0] — Real Interactive Geographic Coastal GIS Map (Leaflet) & Tactical Nautical Layer (2026-10-24)
+* **Real Interactive Moroccan Coastal GIS Map (MoroccanLeafletMap.tsx):**
+  * Integrated Leaflet with true geographic coordinates covering all 3,500 km of Moroccan coastline (Saïdia to Lagouira).
+  * Multi-layer tile engine: Esri Oceans (bathymetric depths), Esri World Imagery (high-res satellite), and National Geographic Physical Terrain.
+  * Moroccan Nautical Lighthouses network with historic flashing periods and WGS84 coordinates.
+  * Real-time oceanographic popups showing live swell height (m), wind speed (knots), and surface sea temperature (°C) for all 17 Moroccan commercial ports and Marine Protected Areas (AMPs).
+
+---
+
 ### [v2.0.0] — 44 Species Catalog, Studio Neural Audio (Darija, FR, EN), Bourse Citoyenne, Social Share Cards & Edge Vision AI (2026-10-24)
 * **Full 44-Species Moroccan Halieutic Catalog Alignment:**
   * Complete biological data, dialectal names (Chamal, Oriental/Tarifit, Centre, Sud/Amazigh), Dahir 1973 statutory sizes, and ONP wholesale spot pricing for all 44 species (`merou-brun`, `lotte-baudroie`, `turbot`, `marbre`, `sar-tambour`, `liche-amie`, `rascasse-rouge`, `ombrine`, `homard-europeen`, `dorade-grise`, `cernier`, `grande-vive`).
