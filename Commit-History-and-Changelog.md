@@ -6,6 +6,26 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
+### [v2.0.0] — 44 Species Catalog, Studio Neural Audio (Darija, FR, EN), Bourse Citoyenne, Social Share Cards & Edge Vision AI (2026-10-24)
+* **Full 44-Species Moroccan Halieutic Catalog Alignment:**
+  * Complete biological data, dialectal names (Chamal, Oriental/Tarifit, Centre, Sud/Amazigh), Dahir 1973 statutory sizes, and ONP wholesale spot pricing for all 44 species (`merou-brun`, `lotte-baudroie`, `turbot`, `marbre`, `sar-tambour`, `liche-amie`, `rascasse-rouge`, `ombrine`, `homard-europeen`, `dorade-grise`, `cernier`, `grande-vive`).
+* **High-Fidelity Studio Neural Voice Pack (132 Recordings across Darija, French & English):**
+  * Native Moroccan Arabic (`ar-MA-JamalNeural`), French (`fr-FR-VivienneMultilingualNeural`), and English (`en-US-ChristopherNeural`) studio MP3 files in `public/audio/fish/ar/`, `public/audio/fish/fr/`, and `public/audio/fish/en/`.
+  * Dynamic multilingual pronunciation audio matching active UI browsing language.
+* **Bourse Citoyenne (Crowdsourced Souk & Port Price Reporter) (`CommunityPriceReporter.tsx`):**
+  * Live crowdsourced marketplace tracking observed retail prices per kg across 17 coastal Moroccan markets (Marché Central Casablanca, Souk El Had Agadir, Port de Safi, Bab El Marsa Tanger, etc.).
+  * Automated ONP wholesale markup barometer detecting fair margins vs. speculative overpricing.
+  * Citizen confirmation and upvoting counter with `localStorage` persistence.
+* **Dynamic Social Specimen Share Cards (`SpecimenShareCardModal.tsx`) & Schema.org Rich SEO:**
+  * High-res 1200x630 HTML5 Canvas generator rendering Moroccan maritime crest, fish specimen artwork, spot prices, and Dahir 1973 minimum size.
+  * 1-click WhatsApp share button with pre-formatted bilingual Moroccan text and direct link.
+  * Dynamic Schema.org `Product` (`SeafoodProduct`) and `Recipe` JSON-LD injection for Google Search rich cards.
+* **Edge Vision AI Scanner Enhancement (`FishScanner.tsx`):**
+  * Real-time animated bounding box, laser sweep, corneal clarity eye reticle, gill coloration contour arc, and Dahir 1973 length calibrator over live camera video feed.
+  * Biometric sensory HUD controls with interactive toggle.
+
+---
+
 ### [v1.9.0] — Mode Pêcheur en Mer, Full Offline PWA Caching & High-Seas Marine Navigator (2026-10-24)
 * **Full Offline PWA Service Worker Caching ("Mode Pêcheur en Mer"):**
   * Enhanced `vite-plugin-pwa` Workbox engine to precache 112 assets totaling 18.09 MB (`maximumFileSizeToCacheInBytes: 15MB`), including all 44 high-res Moroccan fish specimens in `public/images/fish/`, webfonts, and biological regulatory tables.
