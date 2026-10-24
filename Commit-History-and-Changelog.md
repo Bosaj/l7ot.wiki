@@ -6,7 +6,25 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
-### [v1.6.0] — Royal Latin Typography, Port Landing Clock & Freshness Lab (2026-10-24)
+### [v1.7.0] — Dynamic Language Typography, Coastal Tide & Lunar Clock, Specimen Passport & Vercel Production (2026-10-24)
+* **Tri-Lingual Dynamic Typographic Architecture:**
+  * Resolved font family switching bug: Changing language between Arabic, French, and English now visibly, instantly, and reliably shifts both heading and body typography.
+  * **Arabic (`font-arabic`):** Classical calligraphic dignity with `Amiri` serif headings and `Readex Pro` / `IBM Plex Sans Arabic` body.
+  * **French (`font-french`):** Haute couture French Riviera editorial styling with `Playfair Display` serif headings and `Plus Jakarta Sans` body.
+  * **English (`font-english`):** Imperial Roman inscriptional capitals with `Cinzel` serif headings and `Plus Jakarta Sans` naval telemetry body.
+  * Injected Google Fonts CDN fallback directly in `index.html` alongside `@fontsource` packages.
+* **Moroccan Coastal Tide & Lunar Clock (`MoroccanTideAndLunarClock.tsx`):**
+  * Astronomical lunar phase calculation engine (real-time illumination %, synodic cycle day, Spring/Neap tides *Vives-Eaux / Mortes-Eaux* indicator).
+  * Semi-diurnal tide predictions (high tide, low tide, tidal coefficients, water height in meters) for 6 major Moroccan ports: Tanger Med, Casablanca, Safi, Essaouira, Agadir, and Dakhla.
+  * Dedicated artisanal & surfcasting fishery recommendations for each lunar and tidal phase.
+* **Printable Specimen Passport & Fiche Technique (`FishSpecimenPassportModal.tsx`):**
+  * 1-click printable technical passport adhering to Dahir 1973 minimum commercial catch size, nutritional breakdown, regional ports, and culinary methods.
+  * Native `window.print()` styling and instant formatted Markdown clipboard export.
+* **Live Vercel Production Deployment:**
+  * Deployed live at [https://l7ot.vercel.app](https://l7ot.vercel.app) and [https://l7ot-atlas.vercel.app](https://l7ot-atlas.vercel.app).
+  * Automated Vercel CLI deployment via team scope `bosajs-projects` with zero-downtime edge caching.
+
+---
 * **Royal & Premium Latin Typography Architecture:**
   * Inscriptional Latin display typography (`Cinzel` & `Playfair Display`) delivering imperial, regal majesty for English and French translations.
   * Modern geometric UI body typography via `@fontsource-variable/plus-jakarta-sans` with tight optical kerning (`tracking-[-0.012em]`).
