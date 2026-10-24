@@ -11,8 +11,17 @@ Welcome to the technical implementation guide for **L7OT (الحوت)**.
 * **Styling Engine:** Tailwind CSS v4 + `@tailwindcss/vite`
 * **Typography:** `@fontsource/amiri`, `@fontsource/ibm-plex-sans-arabic`, `@fontsource-variable/fraunces`, `@fontsource-variable/jetbrains-mono`
 * **Iconography:** `lucide-react`
-* **Testing:** Vitest 5.x + `@testing-library/react` + `jsdom`
-* **PWA:** `vite-plugin-pwa` (offline caching and service workers)
+* **Audio Synthesizer:** Pure Web Audio API (`SoundEngine` with oscillator nodes, biquad filters & gain envelopes)
+* **Testing:** Vitest 5.x + `@testing-library/react` + `jsdom` (26/26 tests passing)
+* **Containerization:** Multi-stage Docker build with `node:22-alpine` & `nginx:alpine`
+* **Cloud & Edge Hosting:** Netlify Edge CDN & GitHub Pages
+
+---
+
+## 🌐 Live Deployments
+
+* **Production URL:** [https://l7ot-morocco.netlify.app](https://l7ot-morocco.netlify.app)
+* **GitHub Repository:** [https://github.com/Bosaj/l7ot](https://github.com/Bosaj/l7ot)
 
 ---
 
@@ -56,63 +65,43 @@ npm run build
 
 ---
 
-## 📁 Repository Directory Structure
+## 🐳 Docker Deployment & Containerization
 
+L7OT is fully containerized with a production multi-stage `Dockerfile` and `docker-compose.yml`:
+
+### Build and Run with Docker
+```bash
+# Build the Docker image
+docker build -t l7ot:latest .
+
+# Run the container exposing port 8080
+docker run -d -p 8080:80 --name l7ot-app l7ot:latest
 ```
-l7ot/
-├── src/
-│   ├── components/
-│   │   ├── AgreementsAndMarket.tsx    # International treaties & trade maps
-│   │   ├── ChefL7ot.tsx               # Charmoula spice calculator
-│   │   ├── CleaningTutorialModal.tsx  # Video filleting guides
-│   │   ├── FishCard.tsx               # Species card with audio & regional badges
-│   │   ├── FishModal.tsx              # Deep specimen modal + science APIs tab
-│   │   ├── FishScanner.tsx            # Camera AI fish identification
-│   │   ├── Header.tsx                 # Telemetry ticker, language & port GPS
-│   │   ├── MarineWeatherAndApis.tsx   # Live waves & 8-API directory explorer
-│   │   ├── MarketGuide.tsx            # 5-senses freshness test & landing ports
-│   │   ├── NutritionCalculator.tsx    # Protein & Omega-3 100g/1kg calculator
-│   │   ├── PriceBadge.tsx             # BiDi RTL/LTR natural currency component
-│   │   ├── RecipeCard.tsx             # Coastal recipe cards
-│   │   ├── RecipeModal.tsx            # Full recipe modal with video player
-│   │   └── SoukBasketAndComparator.tsx# Head-to-head comparator & Kessal cart
-│   ├── data/
-│   │   ├── agreements.ts              # 10 International fisheries treaties
-│   │   ├── fish.ts                    # 32 Moroccan marine species
-│   │   ├── recipes.ts                 # 16 coastal Moroccan recipes
-│   │   └── types.ts                   # Strict TypeScript contracts
-│   ├── hooks/
-│   │   └── useUserPortLocation.ts     # GPS Haversine port detector
-│   ├── i18n/
-│   │   └── strings.ts                 # Tri-lingual localization dictionary
-│   ├── lib/
-│   │   ├── charmoula.ts               # Gram-level spice ratios
-│   │   ├── moroccanRegions.ts         # Port GPS coordinates & price multipliers
-│   │   └── speech.ts                  # Moroccan Darija pronunciation engine
-│   └── services/
-│       └── marineApis.ts              # Real Open-Meteo, WoRMS, OBIS, FishBase clients
-└── .github/
-    └── workflows/
-        ├── ci.yml                     # TypeScript + Vitest + Vite build
-        ├── codeql.yml                 # CodeQL static analysis
-        └── release.yml                # Automated GitHub release packaging
+
+### Run with Docker Compose
+```bash
+docker compose up -d
 ```
+The application is now accessible at `http://localhost:8080/` with:
+* Nginx alpine web server with gzip compression.
+* Immutable 1-year browser cache headers for static assets.
+* Full SPA fallback routing (`try_files $uri $uri/ /index.html =404;`).
+* Content Security Policy & Security headers (`X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`).
 
 ---
 
-## 🧪 Testing Guidelines & Deterministic Mocking
+## 🚢 CI/CD & Deployment Workflows
 
-L7OT uses **Vitest** for component, library, and API testing:
-* **Deterministic Network Mocking:** Third-party APIs (Open-Meteo, WoRMS, OBIS, FishBase, Open Food Facts, GBIF) are strictly mocked using `vi.spyOn(globalThis, 'fetch')` in `src/services/marineApis.test.ts`. This ensures:
-  1. Tests execute in **7ms** without network dependencies.
-  2. Cloud CI runners never fail due to third-party outages or rate limiting.
-  3. Both successful responses and graceful network fallback states are tested thoroughly.
-* **Component Testing:** `src/App.test.tsx` tests navigation tab switching, RTL/LTR layout, regional dialect searches, and localization.
-* **Algorithm Testing:** `src/lib/charmoula.test.ts` and `src/lib/moroccanRegions.test.ts` test gram-level spice formulas and Haversine port geolocation.
+1. **GitHub Actions CI Pipeline (`.github/workflows/ci.yml`):**
+   * Runs on every push and pull request to `main`.
+   * Executes strict `tsc -b`, Vitest test suite, and production `vite build`.
 
-To run the full suite:
-```bash
-npm run test        # Runs all 26 unit and integration tests
-npm run typecheck   # Validates TypeScript types (0 errors)
-npm run build       # Validates production Vite compilation
-```
+2. **CodeQL Security Analysis (`.github/workflows/codeql.yml`):**
+   * Deep AST static analysis for CWE vulnerabilities.
+
+3. **Deploy to GitHub Pages (`.github/workflows/deploy-pages.yml`):**
+   * Deploys production bundle directly to GitHub Pages upon push to `main`.
+
+4. **Netlify Automated Edge CDN:**
+   * Configured via `netlify.toml` and `public/_redirects`.
+   * Instant global caching and zero-downtime atomic deployments.

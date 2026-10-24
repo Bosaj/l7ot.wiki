@@ -79,6 +79,8 @@ The following table provides the full linear history of all commits pushed to th
 
 | # | Commit | Date | Author | Summary & Changes |
 |---|---|---|---|---|
+| 22 | `6603bbf` | 2026-10-24 | Oussama EL HADJI | `feat(coastal-radar, audio, deploy): add Moroccan Coastal Radar, Web Audio haptics, Docker containerization & Netlify deployment` |
+| 21 | `f1bfd4c` | 2026-10-19 | Oussama EL HADJI | `chore: add .github/CODEOWNERS assigning global ownership to @Bosaj` |
 | 20 | `92a11cf` | 2026-10-18 | Oussama EL HADJI | `feat(taxonomy, legal, ux): add 12 Moroccan marine species (44 total), Maritime Law Guide & fix modal UX` |
 | 19 | `c4f3dfa` | 2026-10-18 | Oussama EL HADJI | `fix(ui): correct Arabic exports number format (+31 مليار درهم) and add open-source issue/email reporting footer` |
 | 18 | `a80b6a9` | 2026-10-18 | Oussama EL HADJI | `docs(changelog): record CodeQL CWE-116 fix and updated commit log` |
