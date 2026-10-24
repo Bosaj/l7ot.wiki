@@ -11,7 +11,7 @@ Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides
 * **Live Web App (GitHub Pages):** [https://bosaj.github.io/l7ot/](https://bosaj.github.io/l7ot/)
 * **Live Web App (Netlify):** [https://l7ot-morocco.netlify.app](https://l7ot-morocco.netlify.app)
 * **GitHub Repository:** [https://github.com/Bosaj/l7ot](https://github.com/Bosaj/l7ot)
-* **Latest Release:** [v1.7.0 Release](https://github.com/Bosaj/l7ot/releases/tag/v1.7.0)
+* **Latest Release:** [v1.8.0 Release](https://github.com/Bosaj/l7ot/releases/tag/v1.8.0)
 * **Docker Container:** `docker compose up -d` (Local port 8080)
 
 ---

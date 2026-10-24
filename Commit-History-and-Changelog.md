@@ -6,6 +6,17 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
+### [v1.8.0] — Interactive 3,500 km Moroccan Coastal GIS Map & Port Species Hotspots (2026-10-24)
+* **Interactive 3,500 km Moroccan Coastal GIS Map (`MoroccanCoastalRadar.tsx`):**
+  * Added as first-class Navigation Tab (`02 · خريطة السواحل والموانئ / Carte GIS`) with full mobile and desktop support.
+  * **17 Commercial & Artisanal Ports (ONP):** Tanger Med, Nador Beni Ensar, Al Hoceima, Saïdia, Larache, Mehdia, Casablanca, Oualidia, Safi, Essaouira, Agadir, Sidi Ifni, Tan-Tan, Laâyoune, Boujdour, Dakhla, and Lagouira.
+  * **Multi-Layer GIS Architecture:** Switch between All Layers, 17 Ports/Criées, 5 Marine Protected Areas (Parc National d'Al Hoceima, Lagune de Marchica, Parc National de Souss-Massa, Baie d'Oued Ed-Dahab), and 3 Pelagic Fishery Corridors.
+  * **Direct Catalog Filtering:** 1-click action button (*Filtrer les poissons de ce port dans l'Atlas*) dynamically filtering species by port of landing.
+* **Live Vercel Production Sync:**
+  * Updated and promoted live at [https://l7ot.vercel.app](https://l7ot.vercel.app).
+
+---
+
 ### [v1.7.0] — Dynamic Language Typography, Coastal Tide & Lunar Clock, Specimen Passport & Vercel Production (2026-10-24)
 * **Tri-Lingual Dynamic Typographic Architecture:**
   * Resolved font family switching bug: Changing language between Arabic, French, and English now visibly, instantly, and reliably shifts both heading and body typography.
