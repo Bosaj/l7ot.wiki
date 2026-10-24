@@ -79,6 +79,8 @@ The following table provides the full linear history of all commits pushed to th
 
 | # | Commit | Date | Author | Summary & Changes |
 |---|---|---|---|---|
+| 24 | `7f31ffe` | 2026-10-24 | Oussama EL HADJI | `feat(v1.5.0): add Seasonal Catch Calendar, relative asset paths, 100% species cleaning videos, Vercel config & v1.5.0 release` |
+| 23 | `7aafb5f` | 2026-10-24 | Oussama EL HADJI | `fix(deploy): enable workflow-driven GitHub Pages & configure relative base path` |
 | 22 | `6603bbf` | 2026-10-24 | Oussama EL HADJI | `feat(coastal-radar, audio, deploy): add Moroccan Coastal Radar, Web Audio haptics, Docker containerization & Netlify deployment` |
 | 21 | `f1bfd4c` | 2026-10-19 | Oussama EL HADJI | `chore: add .github/CODEOWNERS assigning global ownership to @Bosaj` |
 | 20 | `92a11cf` | 2026-10-18 | Oussama EL HADJI | `feat(taxonomy, legal, ux): add 12 Moroccan marine species (44 total), Maritime Law Guide & fix modal UX` |
@@ -121,3 +123,7 @@ The following table provides the full linear history of all commits pushed to th
 ### 4. CodeQL Incomplete Multi-Character Sanitization (CWE-116)
 * **The Problem:** CodeQL security scanning flagged `scripts/download-images.mjs` with rule `js/incomplete-multi-character-sanitization` due to single-pass `.replace(/<[^>]+>/g, '')` on untrusted Wikimedia metadata.
 * **The Fix:** Implemented `sanitizeHtml()` with an iterative loop stripping nested tags until fixed-point equality, followed by single-character markup neutralizer `.replace(/[<>]/g, '')`, permanently resolving security alert #1.
+
+### 5. Subpath Asset Resolution on GitHub Pages
+* **The Problem:** Images specified with absolute root paths (e.g. `/favicon.svg`, `/images/fish/sardine.jpg`) resulted in broken image icons on GitHub Pages because the repository was hosted under a subpath (`https://bosaj.github.io/l7ot/`), causing browsers to request non-existent assets from `https://bosaj.github.io/`.
+* **The Fix:** Implemented `assetHelper.ts` with `getAssetUrl()` and standardized relative path resolution (`./images/...`), ensuring assets resolve properly whether deployed at domain root (Netlify, Docker) or subpath (GitHub Pages).

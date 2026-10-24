@@ -7,9 +7,11 @@ Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides
 ## 🚀 Live Deployments
 
 * **Live Production Web App (Netlify):** [https://l7ot-morocco.netlify.app](https://l7ot-morocco.netlify.app)
+* **Live Web App (GitHub Pages):** [https://bosaj.github.io/l7ot/](https://bosaj.github.io/l7ot/)
 * **GitHub Repository:** [https://github.com/Bosaj/l7ot](https://github.com/Bosaj/l7ot)
-* **Docker Hub / Local Image:** `docker pull l7ot:latest` or `docker compose up -d`
-* **GitHub Pages Pipeline:** Configured via `.github/workflows/deploy-pages.yml`
+* **Latest Release:** [v1.5.0 Release](https://github.com/Bosaj/l7ot/releases/tag/v1.5.0)
+* **Docker Container:** `docker compose up -d` (Local port 8080)
+* **Vercel Parity:** Configured via `vercel.json`
 
 ---
 
@@ -19,13 +21,14 @@ Welcome to the official **L7OT (الحوت)** Knowledge Base. This Wiki provides
 |---|---|---|
 | **Species Catalog** | 44 Moroccan marine species with Latin taxonomy, nutrition, and market values | [View Catalog →](Species-Catalog) |
 | **Regional Dialects** | Coastal Darija, Tarifit (Oriental), Chamali, and Souss/Hassani fish names | [View Dialects →](Regional-Dialects-Morocco) |
+| **Seasonal Catch & Bio-Rest** | 12-month interactive Moroccan seafood calendar, peak seasons & ministerial bans | [View Regulations →](Moroccan-Maritime-Law-and-Fishing-Regulations) |
 | **Moroccan Coastal Radar** | 3,500 km interactive coastline, 13 port stations, real-time swell, wind & water temp | [View Dev Setup →](Developer-Setup) |
 | **Marine APIs Architecture** | Real-time wave telemetry, WoRMS, OBIS, FishBase, and Open Food Facts APIs | [View API Guide →](Marine-APIs-Architecture) |
-| **Culinary & Kessal** | Authentic Moroccan charmoula formulas, coastal tagines, and multi-language video guide | [View Recipes & Kessal →](Culinary-and-Kessal-Guide) |
+| **Culinary & Kessal** | Authentic Moroccan charmoula formulas, coastal tagines, and 100% video filleting guides | [View Recipes & Kessal →](Culinary-and-Kessal-Guide) |
 | **Economics & Treaties** | ONP port auctions, wholesale market drivers, and 10 international treaties | [View Economics →](Economics-and-Treaties) |
 | **Maritime Law & Spearfishing** | Moroccan fishing laws (Dahir 1973, Arrêté 1154-88), minimum sizes, and biological rest | [View Regulations →](Moroccan-Maritime-Law-and-Fishing-Regulations) |
 | **AI Scanner** | Computer vision species identification and sensory freshness classification | [View AI Scanner →](Fish-Scanner-AI) |
-| **Developer Setup & Docker** | Local setup, multi-stage Docker build, Nginx SPA config, Vitest suite, and Netlify | [View Dev Setup →](Developer-Setup) |
+| **Developer Setup & Multi-Cloud** | Local setup, multi-stage Docker build, Nginx SPA config, Vitest suite, and Netlify | [View Dev Setup →](Developer-Setup) |
 | **Commit History & Releases** | Full chronological git log from initial commit to v1.5.0 | [View Commit History →](Commit-History-and-Changelog) |
 
 ---
@@ -47,6 +50,7 @@ L7OT unifies these domains into a single, high-performance, open-source web plat
 ## 📊 Core Dataset At a Glance
 
 * **Documented Species:** 44 verified Moroccan marine species.
+* **Cleaning Video Coverage:** 100% of species equipped with dedicated tutorials in Darija, French, and English.
 * **Coastal Recipes:** 16 heritage recipes with curated video guides.
 * **International Treaties:** 10 bilateral and multilateral agreements analyzed.
 * **Supported Dialects:** 4 primary coastal zones (Oriental/Rif, Chamal, Centre, Souss/Sahara).
@@ -54,3 +58,4 @@ L7OT unifies these domains into a single, high-performance, open-source web plat
 * **Connected APIs:** 8 free and open oceanographic, meteorological, and taxonomic APIs.
 * **Supported Languages:** Arabic (العربية - RTL), French (Français), English (English).
 * **Synthesizer Engine:** Pure Web Audio API maritime soundscapes (sonar, wave bubbles, acoustic clicks).
+* **Automated Tests:** 29/29 Vitest tests passing with 0 flaky network dependencies.
