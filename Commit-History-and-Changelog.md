@@ -6,7 +6,24 @@ This page documents the complete chronological development trajectory of **L7OT 
 
 ## 🚀 Release Milestones
 
-### [v1.4.0] — Expanded Marine Taxonomy (44 Species Total) & Multi-Language Video Guide (2026-10-18)
+### [v1.6.0] — Royal Latin Typography, Port Landing Clock & Freshness Lab (2026-10-24)
+* **Royal & Premium Latin Typography Architecture:**
+  * Inscriptional Latin display typography (`Cinzel` & `Playfair Display`) delivering imperial, regal majesty for English and French translations.
+  * Modern geometric UI body typography via `@fontsource-variable/plus-jakarta-sans` with tight optical kerning (`tracking-[-0.012em]`).
+  * Modern Arabic clean typography via `@fontsource-variable/readex-pro` alongside classical `Amiri` Naskh.
+  * Automatic `document.documentElement.lang` and `dir` dynamic synchronization in `App.tsx`.
+* **Interactive 5-Sense Freshness Diagnostic Lab (`MarketGuide.tsx`):**
+  * 5-point interactive sensory inspection (Eyes, Gills, Skin, Flesh, Aroma) with real-time scoring and certification (*Grade A+ Criée Royale*, *Frais Standard*, *Passé*).
+* **Moroccan Fleet Landing Schedule & Port Market Clock:**
+  * Exact landing hours for Pêche Artisanale (06:00-09:00), Coastal Trawlers (11:00-14:30), and Pelagic Sardine Seiners (20:30-02:00).
+* **Localized Primary Titles in Specimen Cards:**
+  * Prominent English/French species titles on specimen cards and detail modals when browsing in LTR mode.
+* **Touch-Action Mobile Scroll Lock:**
+  * Enforced `touchAction = 'none'` across all modal dialogs to eliminate iOS Safari touch background bounce.
+
+---
+
+### [v1.5.0] — Seasonal Catch Calendar, Coastal Radar & Audio Synthesizer (2026-10-24)
 * **12 New Commercial Species (44 Total):**
   * Integrated Mérou brun, Baudroie (Lotte), Turbot, Marbré, Sar tambour, Liche amie, Rascasse rouge, Ombrine côtière, Homard bleu, Dorade grise, Cernier commun, and Grande vive.
   * Sourced 12 high-resolution, curated Wikimedia Commons photos stored in `public/images/fish/` with licensing attribution in `CREDITS.json`.
