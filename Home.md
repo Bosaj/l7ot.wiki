@@ -1,5 +1,7 @@
 # Welcome to the L7OT (الحوت) Wiki
 
+**Live:** <https://l7ot.vercel.app>
+
 **L7OT** is the authoritative open-source encyclopedia and culinary companion for Moroccan fish and seafood, celebrating Morocco's 3,500 km of Atlantic and Mediterranean waters.
 
 ## Navigation
